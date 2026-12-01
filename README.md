@@ -19,7 +19,7 @@ I build innovative software and web solutions while exploring research-driven ap
 
 ## About me
 
-- 🎓 **Education:** B.Sc. in Computer Science & Engineering, United International University (October, 2022 – November, 2026), **CGPA 3.72 / 4.00**
+- 🎓 **Education:** B.Sc. in Computer Science & Engineering, United International University (October 15, 2022 – November 10, 2026), **CGPA 3.72 / 4.00**
 - 🔭 **Now:** Open to **full-time and remote roles** and internships in data science, security and software engineering related feilds.
 - 🧪 **Active research:** AI-driven zero-trust security for smart cities, entropy-guided K-medoids clustering, and a hybrid-ensemble malware detection system.
 - 💡 **Interests:** Network & Cybersecurity, Data Science, AI, Machine Learning, Computer Vision.
