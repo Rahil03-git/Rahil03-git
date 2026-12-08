@@ -50,8 +50,8 @@ I build innovative software and web solutions while exploring research-driven ap
 | AI-driven zero-trust security framework for next-generation smart cities *(submitted to ECCE Conference 2027)* | Network & Cybersecurity, AI, Machine Learning | 2025–26 |
 | Zero-reference low-light image enhancement using adaptive contrast and edge preservation | Computer Vision and Image Processing | 2026 |
 | Entropy-guided initialization for K-medoids clustering: improving cluster stability and convergence on real-world datasets | Data Mining and Machine Learning | 2026 |
-| An intelligent malware detection system in modern cybersecurity using a hybrid-ensemble machine learning model | Machine Learning and Cybersecurity | 2025 |
-| Security vulnerability of the Diffie–Hellman key exchange under MITM attacks | Computer & Network Security | 2025 |
+| An intelligent malware detection system in modern cybersecurity using a hybrid-ensemble machine learning model | Machine Learning and Cybersecurity | 2026 |
+| Security vulnerability of the Diffie–Hellman key exchange under MITM attacks | Computer & Network Security | 2026 |
 | Blockchain for e-waste tracking and recycling management | Blockchain and Machine Learning | 2025 |
 
 ---
