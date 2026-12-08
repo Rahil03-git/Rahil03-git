@@ -24,7 +24,7 @@ I build innovative software and web solutions while exploring research-driven ap
 - 🧪 **Active research:** AI-driven zero-trust security for smart cities, entropy-guided K-medoids clustering, and a hybrid-ensemble malware detection system.
 - 💡 **Interests:** Network & Cybersecurity, Data Science, AI, Machine Learning, Computer Vision.
 - 🏆 **Achievements:** Champions Trophy at CSE Project Show 262 (FYDP 3, Team Leader of Catalyst 505) and Champions at CSE Poster Show 223.
-- 🤝 **Activities:** UIU Model United Nations Club, Robotics Club and Computer Club, plus 5+ years of private tutoring.
+- 🤝 **Activities:** UIU Model United Nations Club, UIU Robotics Club and UIU Computer Club, plus 5+ years of private tutoring.
 - 💬 **Ask me about:** Java, HTML, CSS, PHP, Python, ML, AI, full-stack development and research.
 - 📍 **Based in:** Dhaka, Bangladesh · **Languages:** Bengali (native), English (fluent).
 
